@@ -1,0 +1,7 @@
+Best Model Information
+======================
+model_name: XGBoost
+accuracy: 0.6467391304347826
+precision: 0.6424966133046279
+recall: 0.6467391304347826
+f1_score: 0.6443359449711936
